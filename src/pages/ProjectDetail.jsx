@@ -121,7 +121,7 @@ const ProjectDetail = () => {
         updateProject(id, kpiData);
     };
 
-    if (!project) return <div className="p-8 text-center pt-20">Dự án không tồn tại. <Link to="/projects" className="text-blue-600 hover:underline">Quay lại</Link></div>;
+    if (!project) return <div className="p-8 text-center pt-20">Dự án không tồn tại. <Link to="/du-an/" className="text-blue-600 hover:underline">Quay lại</Link></div>;
 
     const quarters = project.quarters || [];
 
@@ -194,7 +194,7 @@ const ProjectDetail = () => {
             {/* Header */}
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-200 pb-6">
                 <div className="flex items-start gap-4">
-                    <Link to="/projects" className="mt-1 p-2 hover:bg-slate-100 rounded-full text-slate-500 transition-colors">
+                    <Link to="/du-an/" className="mt-1 p-2 hover:bg-slate-100 rounded-full text-slate-500 transition-colors">
                         <ArrowLeft className="w-5 h-5" />
                     </Link>
                     <div>
@@ -216,7 +216,7 @@ const ProjectDetail = () => {
                                         onClick={() => {
                                             if (confirm('Bạn có chắc muốn xóa dự án này?')) {
                                                 deleteProject(project.id);
-                                                navigate('/projects');
+                                                navigate('/du-an/');
                                             }
                                         }}
                                         className="p-2 text-slate-400 hover:text-red-600 hover:bg-red-50 rounded-full transition-colors"
@@ -267,7 +267,7 @@ const ProjectDetail = () => {
                         </div>
                     </div>
 
-                    <Link to={`/projects/${id}/keywords`} className="group flex items-center gap-4 bg-white border border-slate-200 hover:border-blue-400 p-3 pr-6 rounded-2xl shadow-sm hover:shadow-md transition-all cursor-pointer">
+                    <Link to={`/du-an/${id}/keywords/`} className="group flex items-center gap-4 bg-white border border-slate-200 hover:border-blue-400 p-3 pr-6 rounded-2xl shadow-sm hover:shadow-md transition-all cursor-pointer">
                         {/* Top KPIs */}
                         <div className="flex gap-4">
                             {/* Top 3 */}

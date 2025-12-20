@@ -54,7 +54,7 @@ const Projects = () => {
                     <div key={project.id} className="group relative bg-white rounded-2xl p-6 shadow-sm border border-slate-100 hover:shadow-md transition-all h-full flex flex-col">
 
 
-                        <Link to={`/projects/${project.id}`} className="block h-full pt-2">
+                        <Link to={`/du-an/${project.id}/`} className="block h-full pt-2">
                             <div className="flex items-start justify-between mb-4">
                                 <div className="flex items-start gap-3">
                                     <div className={clsx(

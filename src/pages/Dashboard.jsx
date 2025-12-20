@@ -169,7 +169,7 @@ const Dashboard = () => {
                             <Award className="w-5 h-5 text-blue-600" />
                             <h3 className="font-bold text-slate-800">Hiệu suất Nhân sự</h3>
                         </div>
-                        <Link to="/employees" className="text-blue-600 text-sm font-medium hover:underline flex items-center gap-1">
+                        <Link to="/nhan-su/" className="text-blue-600 text-sm font-medium hover:underline flex items-center gap-1">
                             Xem tất cả <ChevronRight className="w-4 h-4" />
                         </Link>
                     </div>
@@ -244,7 +244,7 @@ const Dashboard = () => {
                             <BarChart3 className="w-5 h-5 text-violet-600" />
                             <h3 className="font-bold text-slate-800">Hiệu suất Team</h3>
                         </div>
-                        <Link to="/teams" className="text-blue-600 text-sm font-medium hover:underline">
+                        <Link to="/quan-ly-team/" className="text-blue-600 text-sm font-medium hover:underline">
                             <ChevronRight className="w-4 h-4" />
                         </Link>
                     </div>
@@ -362,13 +362,13 @@ const Dashboard = () => {
                             <TrendingUp className="w-5 h-5 text-blue-600" />
                             <h3 className="font-bold text-slate-800">Tiến độ Dự án</h3>
                         </div>
-                        <Link to="/projects" className="text-blue-600 text-sm font-medium hover:underline flex items-center gap-1">
+                        <Link to="/du-an/" className="text-blue-600 text-sm font-medium hover:underline flex items-center gap-1">
                             Xem tất cả <ChevronRight className="w-4 h-4" />
                         </Link>
                     </div>
                     <div className="p-4 space-y-4">
                         {activeProjects.slice(0, 4).map(project => (
-                            <Link key={project.id} to={`/projects/${project.id}`} className="block group">
+                            <Link key={project.id} to={`/du-an/${project.id}/`} className="block group">
                                 <div className="flex items-center justify-between mb-2">
                                     <span className="font-medium text-slate-700 text-sm group-hover:text-blue-600 transition-colors">{project.name}</span>
                                     <span className={clsx(
